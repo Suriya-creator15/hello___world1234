@@ -11,4 +11,4 @@ A simple plain HTML website displaying "Hello World" with no styling or scripts.
 Open `index.html` directly in any web browser.
 
 
-Just a simple change 
+Just a simple change in readme 
